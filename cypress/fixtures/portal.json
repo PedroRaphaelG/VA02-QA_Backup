@@ -1,0 +1,25 @@
+{
+  "portal": {
+    "baseUrl": "https://portaldatransparencia.gov.br",
+    "title": "Portal da Transparência do Governo Federal",
+    "organ": "Controladoria-Geral da União"
+  },
+  "urls": {
+    "home": "/",
+    "expensesList": "/despesas/lista-consultas",
+    "expensesPanel": "/despesas",
+    "expensesByOrgan": "/despesas/por-orgao/orgaos-superiores",
+    "revenuesConsultation": "/receitas/consulta",
+    "servantsOrgan": "/servidores/orgao",
+    "servantsConsultation": "/servidores/consulta",
+    "contracts": "/contratos/consulta"
+  },
+  "filters": {
+    "years": ["2022", "2023", "2024"],
+    "currentYear": "2024"
+  },
+  "searches": {
+    "servantNames": ["Silva", "Santos", "Oliveira"],
+    "searchTerm": "educação"
+  }
+}
