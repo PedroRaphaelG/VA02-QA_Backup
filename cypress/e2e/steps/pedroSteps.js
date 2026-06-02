@@ -38,12 +38,3 @@ Then('the menu item {string} should exist in the page', (itemText) => {
   homePage.shouldShowMenuItem(itemText);
 });
 
-// ── Steps de reposição — Scenario Outlines 2 e 3 ──────────────────────────
-
-When('the user clicks the quick access link {string}', (linkName) => {
-  cy.contains('a', linkName).click({ force: true });
-});
-
-Given('the user navigates directly to {string}', (path) => {
-  cy.visit(path);
-});

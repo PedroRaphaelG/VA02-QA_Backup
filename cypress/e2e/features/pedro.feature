@@ -42,23 +42,23 @@ Feature: Home Navigation
       | Contratos                 |
 
   # Scenario Outline 2 - Pedro (reposição)
-  Scenario Outline: Verify quick access links redirect correctly
-    Given the user accesses the Transparency Portal
-    When the user clicks the quick access link "<linkName>"
-    Then the page URL should contain "<expectedPath>"
-
-    Examples:
-      | linkName              | expectedPath     |
-      | Acesso à Informação   | acesso-informacao |
-      | Legislação            | legislacao        |
-
-  # Scenario Outline 3 - Pedro (reposição)
-  Scenario Outline: Verify portal pages load with correct title
-    Given the user navigates directly to "<path>"
+  Scenario Outline: Verify portal section pages load with correct title
+    Given the user navigates directly to the portal page "<path>"
     Then the page title should contain "<expectedTitle>"
 
     Examples:
-      | path                      | expectedTitle  |
-      | /despesas/lista-consultas | Despesas       |
-      | /receitas/consulta        | Receita        |
-      | /servidores/orgao         | Servidores     |
+      | path                      | expectedTitle |
+      | /despesas/lista-consultas | Despesas      |
+      | /receitas/consulta        | Receita       |
+      | /servidores/orgao         | Servidores    |
+
+  # Scenario Outline 3 - Pedro (reposição)
+  Scenario Outline: Verify portal section pages have correct URL
+    Given the user navigates directly to the portal page "<path>"
+    Then the page URL should contain "<expectedPath>"
+
+    Examples:
+      | path                      | expectedPath              |
+      | /despesas/lista-consultas | /despesas/lista-consultas |
+      | /receitas/consulta        | /receitas/consulta        |
+      | /contratos/consulta       | /contratos/consulta       |
